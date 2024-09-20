@@ -1,1 +1,1 @@
-Welcome to the backend_study wiki!
+[Backend Study Week 1](1주차)
