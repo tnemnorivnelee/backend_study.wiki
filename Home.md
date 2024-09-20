@@ -1,1 +1,1 @@
-[Backend Study Week 1](Week 1)
+[Backend Study Week 1](Week1)
