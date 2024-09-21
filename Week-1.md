@@ -39,26 +39,34 @@
 ***
 
 # Annotation
+* 데이터에 주석을 다는 작업.
+* 소스 코드가 컴파일되거나 실행될 때 컴파일러 및 다른 프로그램에게 필요한 정보를 전달해 주는 문법 요소.
+* 보통 앞에 '@'를 붙여서 사용한다.
+* 자바에서 표준, 메타, 사용자 어노테이션이 있다.
 
 ## Constructor Annotation
 1. @RequiredArgsConstructor
 2. @NoArgsConstructor
 3. @AllArgsConstructor
 
-# Controller Annotation
+## Controller Annotation
 1. @Controller
 2. @RestController
 
-# ???
+## ???
 1. @MappedSuperclass
 2. @Transactional
 3. @RequestBody
 4. @ResponseBody
 
+***
+
 # Method??
 
 ## ResponseEntity
 ## 
+
+***
 
 # Pagination??
 
