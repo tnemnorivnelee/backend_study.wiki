@@ -1,3 +1,68 @@
+# Representational State Transfer API(REST API)
+* 리소스의 이름으로 구분하여 해당 리소스의 데이터를 안전하게 교환하기 위해 사용한다.
+* 표준 HTTP 프로토콜을 사용하여 GET(조회), POST(생성), PUT(수정), DELETE(삭제) 메소드를 사용할 수 있다.
+
+***
+
+## Restful API 설계 규칙
+1. '/'(슬래시) 는 계층 관계를 나타낸다.
+2. URI 마지막 문자로 '/'를 포함시키지 않는다.
+3. '-'(하이픈) 은 URI 가독성을 높이기 위해 사용한다.
+4. '_'(언더바) 는 URI에 사용하지 않는다.
+5. 대문자 사용을 피해야 한다.
+6. URI에 파일의 확장자 명을 표기하지 않는다.
+
+***
+
+# JavaScript Object Notation(JSON) & eXtensible Markup Language(XML)
+* JSON : key-value 쌍으로 이루어진 데이터 객체 방식을 이용하는 텍스트 기반 데이터 포맷 방식.
+* XML : Tag를 정의하여 데이터를 저장하고 교환할 수 있는 유연한 구조의 방식.
+
+## JSON vs XML
+* JSON 특징
+    1. 간결하고 경량화된 데이터 포맷.
+    2. 비동기 통신에 적합.
+    3. 다양한 프로그래밍 언어에서 해당 포맷 지원.
+    4. 계층적인 구조로 인해 데이터 검색, 수정이 용이.
+
+* XML 특징
+    1. 데이터 정의를 위한 마크업 언어로, HTML과 유사한 계층적 구조.
+    2. 복잡한 데이터 구조를 표현이 가능하기에 대규모 시스템이나 기업 간의 데이터 교환에 용이.
+
+***
+
+# Data Transfer Object(DTO) & Data Access Object(DAO) & Value Object(VO)
+* DTO : 데이터의 일관성을 유지하고 정보 보안을 강화하기 위해 사용하는 데이터 전송 객체.
+* DAO : 데이터베이스에 접근하여 데이터를 조작하는 데이터 접근 객체.
+* VO : DTO와 유사하지만 주로 읽기 전용(setter 미포함)으로 사용되는 경량화된 객체.
+
+***
+
+# Annotation
+
+## Constructor Annotation
+1. @RequiredArgsConstructor
+2. @NoArgsConstructor
+3. @AllArgsConstructor
+
+# Controller Annotation
+1. @Controller
+2. @RestController
+
+# ???
+1. @MappedSuperclass
+2. @Transactional
+3. @RequestBody
+4. @ResponseBody
+
+# Method??
+
+## ResponseEntity
+## 
+
+# Pagination??
+
+
 # Computer Science(CS)
 * 컴퓨터 과학 지식이란 pc 시스템, 언어, 알고리즘, 자료 구조, 네트워크 등 컴퓨터 공학 분야에서
 필수적인 개념과 원리를 이해하기 위해 알아야 할 지식이다.
