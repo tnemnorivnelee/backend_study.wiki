@@ -45,13 +45,13 @@
 * 자바에서 표준, 메타, 사용자 어노테이션이 있다.
 
 ## Constructor Annotation
-1. @RequiredArgsConstructor
-2. @NoArgsConstructor
-3. @AllArgsConstructor
+1. @RequiredArgsConstructor : final이나 @NonNull 어노테이션이 붙은 필드 값을 파라미터로 가지는 생성자 어노테이션.
+2. @NoArgsConstructor : 파라미터가 없는 경우 사용하는 생성자 어노테이션.
+3. @AllArgsConstructor : 모든 필드를 파라미터로 가지는 생성자 어노테이션.
 
 ## Controller Annotation
-1. @Controller
-2. @RestController
+1. @Controller : 주로 MVC 패턴을 따르는 웹 앱에서 사용.
+2. @RestController : 주로 RESTful 웹 서비스를 구현하는데 사용.
 
 ## ???
 1. @MappedSuperclass
@@ -61,14 +61,19 @@
 
 ***
 
-# Method??
+# Class??
 
 ## ResponseEntity
-## 
+* HTTP 응답을 처리하기 위한 클래스, HttpEntity를 상속 받고 있으며 builder 형식의 API 제공.
+* 응답 상태 코드, 응답 헤더, 응답 바디, 응답 전송 등을 설정하여 유연하게 응답을 제어할 수 있다.
 
 ***
 
-# Pagination??
+# Pagination
+* 데이터베이스에서 가져올 수 있는 정보의 양이 무한하지 않기에, 데이터의 양을 페이지 단위로 나누어 가져올 수 있는 기술.
+* 각 페이지마다 인덱스가 존재하여 해당 인덱스로 데이터를 조회 가능.
+
+***
 
 
 # Computer Science(CS)
