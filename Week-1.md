@@ -87,19 +87,19 @@
 
 ***
 
-## ResponseEntity
+# ResponseEntity
 * HTTP 응답을 처리하기 위한 클래스, HttpEntity를 상속 받고 있으며 builder 형식의 API 제공.
 * 응답 상태 코드, 응답 헤더, 응답 바디, 응답 전송 등을 설정하여 유연하게 응답을 제어할 수 있다.
 
 ***
 
-## Pagination
+# Pagination
 * 데이터베이스에서 가져올 수 있는 정보의 양이 무한하지 않기에, 데이터의 양을 페이지 단위로 나누어 가져올 수 있는 기술.
 * 각 페이지마다 인덱스가 존재하여 해당 인덱스로 데이터를 조회 가능.
 
 ***
 
-## Interface & Abstract 
+# Interface & Abstract 
 1. 인터페이스
     * 함수를 생성하고 그 함수의 구현을 강제해 구현 객체의 같은 동작을 보장하기 위해 사용.
     * 다중 상속 가능.
