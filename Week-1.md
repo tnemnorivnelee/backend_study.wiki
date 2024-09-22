@@ -13,37 +13,39 @@
 
 ***
 
-# JavaScript Object Notation(JSON) & eXtensible Markup Language(XML)
-* JSON : key-value 쌍으로 이루어진 데이터 객체 방식을 이용하는 텍스트 기반 데이터 포맷 방식.
-* XML : Tag를 정의하여 데이터를 저장하고 교환할 수 있는 유연한 구조의 방식.
+# JSON & XML
+* JSON(JavaScript Object Notation) : key-value 쌍으로 이루어진 데이터 객체 방식을 이용하는 텍스트 기반 데이터 포맷 방식.
 
-## JSON vs XML
-* JSON 특징
-    1. 간결하고 경량화된 데이터 포맷.
-    2. 비동기 통신에 적합.
-    3. 다양한 프로그래밍 언어에서 해당 포맷 지원.
-    4. 계층적인 구조로 인해 데이터 검색, 수정이 용이.
+    * 특징
 
-* XML 특징
-    1. 데이터 정의를 위한 마크업 언어로, HTML과 유사한 계층적 구조.
-    2. 복잡한 데이터 구조를 표현이 가능하기에 대규모 시스템이나 기업 간의 데이터 교환에 용이.
+        1. 간결하고 경량화된 데이터 포맷.
+        2. 비동기 통신에 적합.
+        3. 다양한 프로그래밍 언어에서 해당 포맷 지원.
+        4. 계층적인 구조로 인해 데이터 검색, 수정이 용이.
+
+* XML(eXtensible Markup Language) : Tag를 정의하여 데이터를 저장하고 교환할 수 있는 유연한 구조의 방식.
+
+    * 특징
+
+        1. 데이터 정의를 위한 마크업 언어로, HTML과 유사한 계층적 구조.
+        2. 복잡한 데이터 구조를 표현이 가능하기에 대규모 시스템이나 기업 간의 데이터 교환에 용이.
 
 ***
 
-# Data Transfer Object(DTO) & Data Access Object(DAO) & Value Object(VO)
+# DTO & DAO & VO
 
-## DTO
+## DTO(Data Transfer Object)
 * 데이터의 일관성을 유지하고 정보 보안을 강화하기 위해 사용하는 순수 데이터 전송 객체.
 * 도메인(엔티티)의 정보 중에 필요한 정보만 사용하기 위해 캡슐화 하여 도메인을 보호.
 * 데이터에 대한 getter, setter 만을 가져야 함.
 * 어떠한 비즈니스 로직을 포함하지 않고 저장, 검색과 같은 로직만 구현.
 
 
-## DAO
+## DAO(Data Access Object)
 * 데이터베이스에 접근하여 데이터를 조작하는 데이터 접근 객체.
 * 패키지 중에서 repository 패키지에 해당.
 
-## VO 
+## VO(Value Object) 
 * DTO와 유사하지만 주로 읽기 전용으로 사용되는 경량화된 객체.
 * 읽기 전용 객체이므로 데이터에 대한 수정이 불가.
 
