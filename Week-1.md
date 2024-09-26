@@ -79,7 +79,7 @@ Tag를 정의하여 데이터를 저장하고 교환할 수 있는 유연한 구
 
 ## 컨트롤러 어노테이션
 1. @Controller : 주로 MVC 패턴을 따르는 웹 앱에서 사용.
-2. @RestController : 주로 RESTful 웹 서비스를 구현하는데 사용.
+2. @RestController : 주로 RESTful 웹 서비스를 구현하는데 사용. @ResponseBody 포함.
 
 ## 기타 어노테이션
 1. @MappedSuperclass
