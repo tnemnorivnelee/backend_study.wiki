@@ -165,6 +165,7 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 # Validation 유효성 검사
 
 # _**ERD 설계하기**_
+[ERD](https://www.erdcloud.com/d/Dr5onBaP7SNbkhqnD)
 
 
 
