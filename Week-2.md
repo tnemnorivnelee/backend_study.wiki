@@ -105,6 +105,8 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 
 객체 지향 설계의 5원칙으로, 소프트웨어의 유연성, 확장성, 유지보수성을 높이기 위한 가이드라인.
 
+***
+
 1. SRP
 > Single Responsibility Principle / 단일 책임 원칙
 
@@ -113,6 +115,8 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 * 해당 원칙은 변경이 발생하면 파급 효과가 적어지도록 하기 위해 사용한다.
 * 데이터를 처리하는 로직과 데이터에 접근하는 로직이 하나의 클래스 내부에 존재하는 경우 이는 SRP를 위반한 것이다.
 * 예시????????????????
+
+***
 
 2. OCP
 > Open-Closed Principle / 개방-폐쇠 원칙
@@ -123,6 +127,8 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 * 이로 인해 코드의 안정정을 유지하면서 변경으로 인한 부작용을 최소화 할 수 있다.
 * 예시????????????????
 
+***
+
 3. LIP????????
 > Liskov Substitution Principle / 리스코프 치환 원칙
 
@@ -131,6 +137,8 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 * 부모를 상속 받는 자식 클래스의 인스턴스를 사용하더라도 프로그램 동작이 일관되게 유지되어야 한다.
 * 상속 관계에서 하위 클래스가 부모 클래스를 대체할 수 있도록 보장한다.
 * 예시????????????????
+
+***
 
 4. ISP
 > Interface Segregation Principle / 인터페이스 분리 원칙
@@ -141,6 +149,8 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 * 차라리 하나의 인터페이스가 아닌 여러 개의 인터페이스로 분리하여 불필요한 의존성을 줄이고 유연성을 높이는 것이 좋다.
 * 예시????????????????
 
+***
+
 5. DIP?????
 > Dependency Inversion Principle / 의존성 역전 원칙
 
@@ -148,6 +158,8 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 
 * 구체적인 클래스보다는 추상화된 인터페이스느 상위 클래스에 의존해야 한다.
 * 이를 통해 클래스 간의 결합도를 낮추고 더 유연한 설계가 가능하다.
+
+***
 
 
 # Validation 유효성 검사
