@@ -75,6 +75,8 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 * 스프링이 관리하는 객체 = Bean!!!!!!!!!!!!!!
 * IoC 컨테이너 or DI 컨테이너.
 * @Bean 어노테이션을 통해 컨테이너에 객체 등록.
+* applicationContext가 알고 있는 객체가 빈??
+* @SpringBootApplication(하위 패키지에서 찾음) @ComponentScan > @Component(@Repository, @Service, @Controller, @Configuration.....
 
 
 ***
