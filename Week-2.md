@@ -163,6 +163,14 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 
 
 # Validation 유효성 검사
+* 어플리케이션에서 사용자의 입력에 대해 유효한지 검사하는 것.
+* 클라이언트와 서버 두 곳 모두 검사를 하면 좋지만, 서버 단에서 유효성 검사는 필수적이다.
+* 스프링의 각각의 레이어에서 유효성 검사를 적절하게 분산시켜 검사를 진행하는 것이 좋다.
+* (근데 각각 어떤 레이어에서 어떤 방식으로 검사를 해야 좋은지는 모르겠다...)
+* spring-boot-starter-validation 라이브러리.
+* 
+
+
 
 # _**ERD 설계하기**_
 [ERD](https://www.erdcloud.com/d/Dr5onBaP7SNbkhqnD)
