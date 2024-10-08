@@ -1,5 +1,45 @@
 # Spring Security
 
+* Authentication(인증)과 Authorization(권한부여)를 주요 기능으로 제공하는 spring 보안 프레임워크.
+
+## 주요 개념
+1. Authentication
+    * 로그인 할 때 사용자 확인
+
+2. Authorization
+    * 사용자가 특정 데이터에 접근하거나 어떤 행위에 대한 권한이 있는지 확인
+    * Role 기반으로 접근 제어 
+    * 세부적인 권한 부여 설정 가능
+
+3. Filter Based Architecture
+    * `Servlet Filter Chain`을 사용하여 보안 적용
+    * 각 요청이 서버에 도달하기 전에 미리 가로채어 인증 및 권한 부여를 처리
+    
+4. SecurityContext
+    * 사용자의 인증 정보 객체 보관함?
+    * 인증이 성공하면 `Authentication` 객체가 `SecurityContext`에 저장되며, 이 정보는 `SecurityContextHolder`가 관리한다.
+
+5. UserDetailsService
+    * `Spring Security`에서 사용자 정보를 얻고자 할 때 사용하는 인터페이스
+    * 응답으로 `UserDetails` 객체가 반환되며, 해당 객체에는 사용자 `ID, PW, Authorization` 등의 정보가 포함된다.
+
+6. 비밀번호 암호화
+    * `PasswordEncoder` 인터페이스를 활용하여 비밀번호 해시
+    * 일반적으로 `BCryptPasswordEncoder` 사용
+
+## 동작 흐름
+1. 사용자가 요청을 보냄. 
+2. 필터 체인 동작. 
+3. 인증 후 SecurityContext에 저장
+4. 요청 처리 후 응답
+
+* 동작 흐름 예시
+    1. 로그인 또는 리소스 접근 요청
+    2. 서버에 요청이 가기 전에 필터 체인이 요청을 사로채어 인증 또는 권한 부여를 수행
+    3. 성공적으로 인증되면, 인증 정보를 SecurityContext에 저장
+    4. 인증 및 권한 부여가 완료되면, 요청이 실제로 처리되고 서버는 응답을 반환
+
+
 
 
 # Session
