@@ -39,8 +39,6 @@
     3. 성공적으로 인증되면, 인증 정보를 SecurityContext에 저장
     4. 인증 및 권한 부여가 완료되면, 요청이 실제로 처리되고 서버는 응답을 반환
 
-![로그인 구조](https://yummi-image-1.s3.amazonaws.com/image-11e9ea95-90aa-4905-b6e8-6a6c88ab00f7.jpg)
-
 
 # Session
 
