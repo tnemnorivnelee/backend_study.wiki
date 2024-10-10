@@ -78,13 +78,12 @@ SOLID 원칙 중, 단일 책임 원칙(Single Responsibility Principle)을 지�
 
 
 ## Spring Container, Bean
-
+* ApplicationContext == Spring container
 * DI를 통해 객체의 생명주기를 관리.
 * 생성된 객체에 추가 기능을 부여하는 독립적인 스프링 컴포넌트(모듈).
 * 스프링이 관리하는 객체 = Bean!!!!!!!!!!!!!!
 * IoC 컨테이너 or DI 컨테이너.
 * @Bean 어노테이션을 통해 컨테이너에 객체 등록.
-* applicationContext가 알고 있는 객체가 빈??
 * @SpringBootApplication(하위 패키지에서 찾음) @ComponentScan > @Component(@Repository, @Service, @Controller, @Configuration.....
 
 # IoC / DI / Spring Container 
